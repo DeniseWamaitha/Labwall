@@ -1,0 +1,30 @@
+.purple{
+    color: purple;
+}
+.red{
+    color: red;
+}
+.blue{
+    color: blue;
+}
+.green{
+    color: greenyellow;
+}
+.orange{
+    color: orange;
+}
+.background{
+    background-color: black;
+    width: 50%;
+    text-align: center;
+}
+.line{
+    border-color: red;
+    width: 100px;
+}
+.white{
+    color: aliceblue;
+}
+
+
+
